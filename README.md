@@ -4,18 +4,14 @@
 
 Hello! My name is Mira Arguelles.
 
-:fish: I study fish methylomes at the Philippine Genome Center - Program for Agriculture, Livestock, Fisheries, and Forestry under the **Tawilis Multi-omics Project**.
+I'm an AI Software Developer at Cambridge University Press & Assessment.
 
-\:cow\: \:pig\: \:mouse\: For my thesis, I looked into the performance of different bisulfite sequencing analysis tools using real and simulated datasets of cattle, pig, and mouse.
-<details>
-    <summary>While I was writing this,</summary>
-    I tried looking for :cattle: emoji but I was only able to come up with a :cow: emoji.
-    <br>
-    From there, I discovered that cows are <b>female cattle</b>.
-    <br>
-    I thought they were different animals. i hope i get a free pass on this. i studied computer science if that helps.
-</details>
-<br>
+Previously:
+
+* Instructor at the Institute of Computer Science, University of the Philippines Los Baños
+  <br><sub>Taught introductory programming, discrete mathematics, Assembly language, database systems, and software engineering.</sub>
+* Student researcher at the Philippine Genome Center - Program for Agriculture
+  <br><sub>Studied tawilis methylomes! *Sardinella tawilis* is the only known freshwater Sardinella species.</sub>
 
 <div align="center">
 
