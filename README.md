@@ -12,7 +12,7 @@ Previously:
   <br><sub>Taught introductory programming, discrete mathematics, Assembly language, database systems, and software engineering.</sub>
 
 * Student researcher at the Philippine Genome Center - Program for Agriculture
-  <br><sub>Studied tawilis methylomes! *Sardinella tawilis* is the only known freshwater Sardinella species.</sub>
+  <br><sub>Studied tawilis methylomes! :fish:</sub>
 
 <br>
 
