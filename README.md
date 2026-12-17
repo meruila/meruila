@@ -4,7 +4,7 @@
 
 Hello! My name is Mira Arguelles.
 
-I'm an AI Software Developer at Cambridge University Press & Assessment.
+I'm an AI Software Developer at Cambridge University Press & Assessment. I like making paper cranes.
 
 Previously:
 
